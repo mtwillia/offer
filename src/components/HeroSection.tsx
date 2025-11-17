@@ -19,7 +19,7 @@ export const HeroSection = () => {
               Descubra o método simples com doces anti-inflamatórios que aceleram o emagrecimento — 
               mesmo que você ache que precisa cortar todo o açúcar para ver resultados.
             </p>
-            <div className="space-y-4">
+            <div className="space-y-4 flex flex-col items-center">
               <Button 
                 onClick={scrollToOffer}
                 size="lg" 
@@ -28,7 +28,7 @@ export const HeroSection = () => {
               >
                 Quero Começar Agora por R$1,99
               </Button>
-              <p className="text-sm text-muted-foreground">
+              <p className="text-sm text-muted-foreground text-center">
                 <span className="line-through">De R$47</span>{" "}
                 <span className="text-primary font-semibold">por apenas R$1,99 por tempo limitado</span>
               </p>
