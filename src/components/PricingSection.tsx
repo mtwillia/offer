@@ -33,17 +33,17 @@ export const PricingSection = () => {
 
           <div className="grid md:grid-cols-2 gap-8 mt-12">
             {/* Basic Plan */}
-            <div className="bg-card p-8 rounded-3xl shadow-card space-y-6">
+            <div className="bg-card p-8 rounded-3xl shadow-card space-y-6 text-center">
               <div>
                 <h3 className="text-2xl font-bold text-foreground mb-2">Plano Básico</h3>
-                <div className="flex items-baseline gap-2">
+                <div className="flex items-baseline gap-2 justify-center">
                   <span className="text-4xl font-bold text-primary">R$1,99</span>
                 </div>
               </div>
               <ul className="space-y-3">
                 {basicPlan.map((item, index) => (
-                  <li key={index} className="flex items-start gap-3">
-                    <CheckCircle2 className="w-6 h-6 text-primary flex-shrink-0 mt-1" />
+                  <li key={index} className="flex items-center justify-center gap-3">
+                    <CheckCircle2 className="w-6 h-6 text-primary flex-shrink-0" />
                     <span className="text-muted-foreground">{item}</span>
                   </li>
                 ))}
@@ -54,7 +54,7 @@ export const PricingSection = () => {
             </div>
 
             {/* Complete Plan */}
-            <div className="bg-card p-8 rounded-3xl shadow-card border-2 border-primary relative space-y-6">
+            <div className="bg-card p-8 rounded-3xl shadow-card border-2 border-primary relative space-y-6 text-center">
               <div className="absolute -top-4 left-1/2 -translate-x-1/2">
                 <div className="bg-primary text-primary-foreground px-4 py-1 rounded-full text-sm font-semibold flex items-center gap-2">
                   <Sparkles className="w-4 h-4" />
@@ -63,14 +63,14 @@ export const PricingSection = () => {
               </div>
               <div>
                 <h3 className="text-2xl font-bold text-foreground mb-2">Plano Completo</h3>
-                <div className="flex items-baseline gap-2">
+                <div className="flex items-baseline gap-2 justify-center">
                   <span className="text-4xl font-bold text-primary">R$7,99</span>
                 </div>
               </div>
               <ul className="space-y-3">
                 {completePlan.map((item, index) => (
-                  <li key={index} className="flex items-start gap-3">
-                    <CheckCircle2 className="w-6 h-6 text-primary flex-shrink-0 mt-1" />
+                  <li key={index} className="flex items-center justify-center gap-3">
+                    <CheckCircle2 className="w-6 h-6 text-primary flex-shrink-0" />
                     <span className="text-muted-foreground">{item}</span>
                   </li>
                 ))}

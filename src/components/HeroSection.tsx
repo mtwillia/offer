@@ -10,7 +10,7 @@ export const HeroSection = () => {
     <section className="gradient-hero py-16 md:py-24 lg:py-32">
       <div className="container mx-auto px-4">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
-          <div className="space-y-8 animate-fade-in">
+          <div className="space-y-8 animate-fade-in text-center">
             <h1 className="font-display text-foreground leading-tight">
               Coma Sobremesa Todos os Dias e{" "}
               <span className="text-primary">Recupere Sua Barriga Lisa</span> Pós-Parto
