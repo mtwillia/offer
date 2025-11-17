@@ -29,9 +29,9 @@ export const OfferSection = () => {
                 São doces que ajudam a secar barriga, controlar a vontade por açúcar 
                 e trazer prazer real à sua rotina.
               </p>
-              <div className="space-y-4">
+              <div className="space-y-6">
                 <h3 className="text-2xl font-bold text-foreground">Como Funciona:</h3>
-                <div className="space-y-3">
+                <div className="grid gap-4">
                   {[
                     "Escolha uma das receitas práticas e rápidas",
                     "Faça com ingredientes simples que você já tem",
@@ -39,9 +39,15 @@ export const OfferSection = () => {
                     "Sinta mais leveza, saciedade e autoestima",
                     "Continue sua transformação com apoio real"
                   ].map((step, index) => (
-                    <div key={index} className="flex items-center justify-center gap-3">
-                      <CheckCircle2 className="w-6 h-6 text-primary flex-shrink-0" />
-                      <p className="text-foreground">{step}</p>
+                    <div 
+                      key={index} 
+                      className="bg-card p-6 rounded-2xl shadow-card flex items-center gap-4 transition-smooth hover:shadow-soft hover:-translate-y-1 animate-fade-in"
+                      style={{ animationDelay: `${index * 0.1}s` }}
+                    >
+                      <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
+                        <CheckCircle2 className="w-6 h-6 text-primary" />
+                      </div>
+                      <p className="text-foreground text-left font-medium">{step}</p>
                     </div>
                   ))}
                 </div>
