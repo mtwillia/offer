@@ -43,10 +43,10 @@ export const FAQSection = () => {
                 value={`item-${index}`}
                 className="bg-card rounded-2xl shadow-card px-6 border-none"
               >
-                <AccordionTrigger className="text-left font-semibold text-foreground hover:text-primary">
+                <AccordionTrigger className="text-center font-semibold text-foreground hover:text-primary">
                   {faq.question}
                 </AccordionTrigger>
-                <AccordionContent className="text-muted-foreground">
+                <AccordionContent className="text-muted-foreground text-center">
                   {faq.answer}
                 </AccordionContent>
               </AccordionItem>

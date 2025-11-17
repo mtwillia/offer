@@ -12,7 +12,7 @@ export const ProblemSection = () => {
               className="rounded-3xl shadow-card w-full h-auto"
             />
           </div>
-          <div className="order-1 lg:order-2 space-y-6">
+          <div className="order-1 lg:order-2 space-y-6 text-center">
             <h2 className="font-display text-foreground">
               Você se sente presa em um ciclo impossível?
             </h2>

@@ -24,7 +24,7 @@ export const OfferSection = () => {
                 className="rounded-3xl shadow-card w-full h-auto"
               />
             </div>
-            <div className="space-y-6">
+            <div className="space-y-6 text-center">
               <p className="text-lg text-muted-foreground">
                 São doces que ajudam a secar barriga, controlar a vontade por açúcar 
                 e trazer prazer real à sua rotina.
@@ -39,8 +39,8 @@ export const OfferSection = () => {
                     "Sinta mais leveza, saciedade e autoestima",
                     "Continue sua transformação com apoio real"
                   ].map((step, index) => (
-                    <div key={index} className="flex items-start gap-3">
-                      <CheckCircle2 className="w-6 h-6 text-primary flex-shrink-0 mt-1" />
+                    <div key={index} className="flex items-center justify-center gap-3">
+                      <CheckCircle2 className="w-6 h-6 text-primary flex-shrink-0" />
                       <p className="text-foreground">{step}</p>
                     </div>
                   ))}

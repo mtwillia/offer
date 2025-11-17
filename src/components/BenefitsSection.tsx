@@ -35,9 +35,9 @@ export const BenefitsSection = () => {
             {benefits.map((benefit, index) => (
               <div 
                 key={index}
-                className="bg-card p-6 rounded-2xl shadow-card flex gap-4 transition-smooth hover:shadow-soft"
+                className="bg-card p-6 rounded-2xl shadow-card flex flex-col items-center gap-4 transition-smooth hover:shadow-soft text-center"
               >
-                <CheckCircle2 className="w-8 h-8 text-primary flex-shrink-0 mt-1" />
+                <CheckCircle2 className="w-8 h-8 text-primary flex-shrink-0" />
                 <div>
                   <h3 className="text-xl font-bold text-foreground mb-2">{benefit.title}</h3>
                   <p className="text-muted-foreground">{benefit.description}</p>
